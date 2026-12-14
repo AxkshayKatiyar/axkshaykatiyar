@@ -1,6 +1,6 @@
 # 🚀 GitHub Profile Automation & Showcase Engine Setup Guide
 
-**Repository:** [Akshay-Katiyar/Akshay-Katiyar](https://github.com/Akshay-Katiyar)  
+**Repository:** [AxkshayKatiyar/axkshaykatiyar](https://github.com/AxkshayKatiyar)  
 **Author:** Sovereign Multi-Agent Engineering Organization  
 **Version:** 1.0.0 (Production Release)
 
@@ -84,9 +84,9 @@ jobs:
 ### Embedding in README:
 ```markdown
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 ```
 
@@ -156,7 +156,7 @@ Public endpoints like `github-readme-activity-graph.vercel.app` and `github-prof
 4. Under **Environment Variables**, set:
    - `PAT_1`: A GitHub Fine-Grained Personal Access Token with read-only access to Public Repositories (`public_repo`).
 5. Deploy. Your private endpoint will be:
-   `https://your-custom-app.vercel.app/api?username=Akshay-Katiyar`
+   `https://your-custom-app.vercel.app/api?username=AxkshayKatiyar`
 
 ---
 
@@ -187,7 +187,7 @@ GitHub caches all external images through its Camo proxy (`https://camo.githubus
 - **Default TTL**: Typically 4 to 24 hours.
 - **Cache Invalidation**: To force GitHub Camo to re-fetch dynamic cards immediately after updates, append a cache-busting version parameter to the URL:
   ```markdown
-  https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&v=20261023
+  https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&v=20261023
   ```
 
 ---

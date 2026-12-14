@@ -2,7 +2,7 @@
 
 > **Author**: Subagent 17: Master Catalog & Sources Architect  
 > **System**: GitHub Profile Ultimate Badge & Developer Showcase Engine  
-> **Repository**: [Akshay-Katiyar/Akshay-Katiyar](https://github.com/Akshay-Katiyar)  
+> **Repository**: [AxkshayKatiyar/axkshaykatiyar](https://github.com/AxkshayKatiyar)  
 > **Status**: Production-Ready Reference Matrix  
 > **Version**: 1.0.0 (Release 2026)  
 > **Coverage**: 14 Mandatory Categories | 300+ Shields Badges | 36 Programming Languages | 25+ Metrics Cards & Dynamic Visualizers
@@ -117,8 +117,8 @@ Verified social links establish authenticity, direct professional recruiters and
 
 ### Social Counter Badges (`style=social`)
 ```markdown
-[![GitHub Followers](https://img.shields.io/github/followers/Akshay-Katiyar?label=Follow%20%40Akshay-Katiyar&style=social)](https://github.com/Akshay-Katiyar)
-[![GitHub Stars](https://img.shields.io/github/stars/Akshay-Katiyar/Akshay-Katiyar?style=social)](https://github.com/Akshay-Katiyar/Akshay-Katiyar)
+[![GitHub Followers](https://img.shields.io/github/followers/AxkshayKatiyar?label=Follow%20%40Akshay-Katiyar&style=social)](https://github.com/AxkshayKatiyar)
+[![GitHub Stars](https://img.shields.io/github/stars/AxkshayKatiyar/axkshaykatiyar?style=social)](https://github.com/AxkshayKatiyar/axkshaykatiyar)
 [![YouTube Subscribers](https://img.shields.io/youtube/channel/subscribers/UC_x5XG1OV2P6uZZ5FSM9Ttw?style=social)](https://www.youtube.com/@LearningHubBox)
 [![Discord Presence](https://img.shields.io/discord/1089541285374820412?label=Discord&logo=discord&logoColor=white&style=social)](https://discord.gg)
 ```
@@ -554,12 +554,12 @@ Dynamic metrics cards turn a GitHub profile into a live command center, aggregat
 
 #### Main Overview Card
 ```markdown
-[![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Akshay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
 ```
 
 #### Top Languages Card (Compact Donut Mode)
 ```markdown
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-Katiyar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AxkshayKatiyar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
 ```
 
 #### Key Query Parameters
@@ -582,7 +582,7 @@ Dynamic metrics cards turn a GitHub profile into a live command center, aggregat
 Tracks unbroken daily contribution sequences with fire animations and milestone markers.
 
 ```markdown
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Akshay-Katiyar&theme=tokyonight&hide_border=true&border_radius=10&fire=FF4500)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=AxkshayKatiyar&theme=tokyonight&hide_border=true&border_radius=10&fire=FF4500)](https://git.io/streak-stats)
 ```
 
 #### Key Query Parameters
@@ -600,7 +600,7 @@ Tracks unbroken daily contribution sequences with fire animations and milestone 
 Ranks developer output from Rank C up to SSS across Stars, Commits, Repos, Followers, Issues, and Reviews.
 
 ```markdown
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Akshay-Katiyar&theme=flat&column=6&margin_w=15&margin_h=15&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=AxkshayKatiyar&theme=flat&column=6&margin_w=15&margin_h=15&no-bg=true)](https://github.com/ryo-ma/github-profile-trophy)
 ```
 
 #### Key Query Parameters
@@ -616,7 +616,7 @@ Ranks developer output from Rank C up to SSS across Stars, Commits, Repos, Follo
 Visualizes daily contribution density over the preceding 30 days as a continuous SVG wave.
 
 ```markdown
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Akshay-Katiyar&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AxkshayKatiyar&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 ```
 
 ---
@@ -627,9 +627,9 @@ GitHub supports responsive images that automatically adapt when the viewer toggl
 
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&show_icons=true&theme=tokyonight&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&show_icons=true&theme=default&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&show_icons=true&theme=tokyonight&hide_border=true" alt="Akshay's GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&show_icons=true&theme=tokyonight&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&show_icons=true&theme=default&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&show_icons=true&theme=tokyonight&hide_border=true" alt="Akshay's GitHub Stats" />
 </picture>
 ```
 
@@ -645,9 +645,9 @@ Generates an animated game of Snake devouring git commit squares across your con
 #### Rendering Embed
 ```html
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake.svg" />
 </picture>
 ```
 
@@ -692,7 +692,7 @@ Converts contribution density into an isometric 3D city skyline.
 
 #### Embed Code
 ```markdown
-![3D Profile Contributions](https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/main/profile-3d-contrib/profile-night-rainbow.svg)
+![3D Profile Contributions](https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/main/profile-3d-contrib/profile-night-rainbow.svg)
 ```
 
 #### GitHub Actions Workflow (`.github/workflows/profile-3d.yml`)
@@ -835,7 +835,7 @@ Tracks unique visits to your GitHub profile:
 
 #### Komarev GitHub Profile Views Counter
 ```markdown
-![Profile Views](https://komarev.com/ghpvc/?username=Akshay-Katiyar&style=for-the-badge&color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=AxkshayKatiyar&style=for-the-badge&color=blue)
 ```
 
 #### Hits Counter (Transparent / Badge)
@@ -882,7 +882,7 @@ GitHub strips external HTTP referrers and prevents IP leakage by routing every m
 - **Default TTL**: Camo aggressively caches images from 4 to 24 hours.
 - **Cache Invalidation Technique**: When developing dynamic cards or testing styling changes, append an arbitrary timestamp query parameter:
   ```markdown
-  ![Stats](https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&show_icons=true&v=2026102301)
+  ![Stats](https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&show_icons=true&v=2026102301)
   ```
 - **Shields.io `cacheSeconds`**: Instruct Shields.io upstream cache to expire after a specified duration:
   ```text

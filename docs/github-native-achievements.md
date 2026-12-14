@@ -264,7 +264,7 @@ To showcase genuine achievements transparently, follow these architectural best 
 ### Principle 1: Always Provide 1-Click Verification Links
 Never display static badge imagery without an active hyperlink pointing directly to your live GitHub verification modal or achievements tab:
 ```markdown
-[![Pull Shark](https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png)](https://github.com/Akshay-Katiyar?tab=achievements)
+[![Pull Shark](https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png)](https://github.com/AxkshayKatiyar?tab=achievements)
 ```
 
 ### Principle 2: Architectural Separation of Badges
@@ -277,10 +277,10 @@ The following achievements are verified natively on my GitHub profile:
 
 | Achievement | Tier Earned | Milestones / Evidence | Verification |
 | :--- | :---: | :--- | :---: |
-| **Pull Shark** | **Gold (x4)** | 1,024+ Merged PRs across open source systems | [Verify on Profile](https://github.com/Akshay-Katiyar?tab=achievements) |
-| **Starstruck** | **Silver (x3)** | Author of open-source repositories | [View Repositories](https://github.com/Akshay-Katiyar) |
-| **Galaxy Brain** | **Bronze (x2)** | Accepted Answers in GitHub Discussions | [Verify Discussions](https://github.com/Akshay-Katiyar?tab=achievements) |
-| **Pair Extraordinaire** | **Gold (x4)** | Co-authored engineering PRs | [Inspect Git Commits](https://github.com/Akshay-Katiyar?tab=achievements) |
+| **Pull Shark** | **Gold (x4)** | 1,024+ Merged PRs across open source systems | [Verify on Profile](https://github.com/AxkshayKatiyar?tab=achievements) |
+| **Starstruck** | **Silver (x3)** | Author of open-source repositories | [View Repositories](https://github.com/AxkshayKatiyar) |
+| **Galaxy Brain** | **Bronze (x2)** | Accepted Answers in GitHub Discussions | [Verify Discussions](https://github.com/AxkshayKatiyar?tab=achievements) |
+| **Pair Extraordinaire** | **Gold (x4)** | Co-authored engineering PRs | [Inspect Git Commits](https://github.com/AxkshayKatiyar?tab=achievements) |
 ```
 
 ---

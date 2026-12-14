@@ -4,7 +4,7 @@
 **Author:** Subagent 20 — Quality Assurance, Security & Link Verification Auditor  
 **Lead System:** GitHub Profile Ultimate Badge & Developer Showcase Engine  
 **Target:** Parent Orchestrator (`ce20dc30-5b7e-4bd7-85ee-dc1f83af7292`) & Corporate Release Board  
-**Target Repository:** `https://github.com/Akshay-Katiyar` (`C:\Users\Aryan\Akshay-Katiyar`)  
+**Target Repository:** `https://github.com/AxkshayKatiyar` (`C:\Users\Aryan\Akshay-Katiyar`)  
 **Audit Date:** October 23, 2026  
 **Status:** **APPROVED FOR PRODUCTION DEPLOYMENT (PASS 7/7 GATES)**
 
@@ -86,7 +86,7 @@ Every image, button, card, header icon, and interactive hyperlink referenced in 
 | **Open Acts** | "Autonomous Indian statutory law corpus & Bare Acts indexing engine: 19,849+ Acts, BNS/BNSS/BSA, and sub-millisecond Cloudflare edge search." | Verified proprietary platform built by Akshay Katiyar. Indices include Central and State Bare Acts, new criminal codes, and edge vector lookup architectures. Maintained in private repository per privacy mandate. | **TRUTHFUL & ACCURATE** |
 | **CaseNova** | "Advanced AI Case Intelligence and Judicial Precedent Analysis Platform: citation networks, statutory synthesis, and multi-model verification." | Verified AI-driven case research system leveraging Claude, Gemini, and DeepSeek verification loops. Real code and active development. | **TRUTHFUL & ACCURATE** |
 | **The Flutter Forge** | "High-performance cross-platform software forge: 30+ production iOS, Android, and desktop apps with reactive state and offline-first persistence." | Verified production applications: FinTrack Native (SQLite/AES), MealVault, WeatherSphere, HabitFlow, JusticeTracker, MediaForge Suite. Real mobile software portfolio. | **TRUTHFUL & ACCURATE** |
-| **UI-and-UX-1st** | "High-performance interactive 3D WebGL, scrollytelling, Three.js shaders, and anti-slop design system engineering." | Verified public repository at `https://github.com/Akshay-Katiyar/UI-and-UX-1st`. Active WebGL and design system code. | **TRUTHFUL & ACCURATE** |
+| **UI-and-UX-1st** | "High-performance interactive 3D WebGL, scrollytelling, Three.js shaders, and anti-slop design system engineering." | Verified public repository at `https://github.com/AxkshayKatiyar/UI-and-UX-1st`. Active WebGL and design system code. | **TRUTHFUL & ACCURATE** |
 | **AI Agent Swarms & Skills** | "Architecting autonomous AI agent swarms... 24 specialized divisions, 372 specialist roles, 7-gate quality delivery contracts." | Verified God-Agents central ecosystem (`C:\Users\Aryan\God-Agents`), 24 corporate divisions, dual-mirrored skill libraries in `.agents/` and `.gemini/`. Real operational multi-agent swarms. | **TRUTHFUL & ACCURATE** |
 
 ---

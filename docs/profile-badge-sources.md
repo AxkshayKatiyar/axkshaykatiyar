@@ -2,7 +2,7 @@
 
 > **Author**: Subagent 17: Master Catalog & Sources Architect  
 > **System**: GitHub Profile Ultimate Badge & Developer Showcase Engine  
-> **Repository**: [Akshay-Katiyar/Akshay-Katiyar](https://github.com/Akshay-Katiyar)  
+> **Repository**: [AxkshayKatiyar/axkshaykatiyar](https://github.com/AxkshayKatiyar)  
 > **Status**: Production-Ready Architectural Reference  
 > **Version**: 1.0.0 (Release 2026)  
 > **Scope**: 22 Providers Analyzed | Token Requirements | Rate Limits | Caching Mechanics | Reliability Scores | Self-Hosting Runbooks
@@ -258,7 +258,7 @@ Fetches user repository data, commit counts, star tallies, and pull requests via
    - `PAT_1`: Your personal access token (`ghp_...`).
    - `PAT_2` (optional): Secondary token for load balancing.
 4. Deploy. The card endpoint will be available at:
-   `https://your-vercel-instance.vercel.app/api?username=Akshay-Katiyar`
+   `https://your-vercel-instance.vercel.app/api?username=AxkshayKatiyar`
 
 #### Caching Architecture
 - Upstream Vercel response sets `Cache-Control: public, max-age=1800, s-maxage=1800`.
@@ -281,7 +281,7 @@ Queries user contribution calendar via GitHub GraphQL API. Calculates consecutiv
 
 #### Query Syntax & Parameters
 ```text
-https://streak-stats.demolab.com/?user=Akshay-Katiyar&theme=tokyonight&fire=FF4500&hide_border=true
+https://streak-stats.demolab.com/?user=AxkshayKatiyar&theme=tokyonight&fire=FF4500&hide_border=true
 ```
 
 #### Token & Rate Limits
@@ -466,7 +466,7 @@ jobs:
 
 ### 17. GitHub Profile Views Counters
 
-- **Komarev Counter**: `https://komarev.com/ghpvc/?username=Akshay-Katiyar`
+- **Komarev Counter**: `https://komarev.com/ghpvc/?username=AxkshayKatiyar`
 - **Hits Counter**: `https://hits.seeyoufarm.com/api/count/incr/badge.svg`
 - **Architecture**: Distributed database counter storing unique page hits keyed to GitHub username or URL.
 
@@ -592,10 +592,10 @@ Because Camo hashes the exact URL string, you can force Camo to immediately bypa
 
 ```markdown
 <!-- Standard Cached URL -->
-![Stats](https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar)
+![Stats](https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar)
 
 <!-- Forced Fresh Fetch (Mutated Query String) -->
-![Stats](https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&v=20261023)
+![Stats](https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&v=20261023)
 ```
 
 ---
@@ -621,7 +621,7 @@ flowchart LR
 4. The Action commits the resulting SVGs to an orphan branch named `profile-cache`.
 5. The profile `README.md` references the pre-rendered SVGs directly:
    ```markdown
-   ![GitHub Stats](https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/profile-cache/stats.svg)
+   ![GitHub Stats](https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/profile-cache/stats.svg)
    ```
 
 ### Benefits of the Static Snapshot Architecture

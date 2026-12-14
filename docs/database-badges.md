@@ -2,7 +2,7 @@
 
 **Category:** Databases, Storage, In-Memory Caching, Analytical Data Warehouses & ORMs  
 **System:** GitHub Profile Ultimate Badge & Developer Showcase Engine  
-**Target Profile:** [Akshay-Katiyar](https://github.com/Akshay-Katiyar)  
+**Target Profile:** [Akshay-Katiyar](https://github.com/AxkshayKatiyar)  
 **Verification Standards:** Verified against `simple-icons` v14+ registry, `skill-icons` API, and live Shields.io SVG synthesis.
 
 ---

@@ -1,8 +1,8 @@
 <!--
-  Akshay Katiyar (Akshay-Katiyar): Systems architect, cross-platform founder and open-source creator.
+  Akshay Katiyar (AxkshayKatiyar): Systems architect, cross-platform founder and open-source creator.
   Open-source Claude Code skills, AI agent swarms: Indian statutory law platform (Open Acts), 3D WebGL (UI and UX 1st), and 30+ native applications.
-  GitHub: https://github.com/Akshay-Katiyar
-  Email: 192348432+Akshay-Katiyar@users.noreply.github.com
+  GitHub: https://github.com/AxkshayKatiyar
+  Email: 192348432+AxkshayKatiyar@users.noreply.github.com
 -->
 
 <div align="center">
@@ -14,26 +14,26 @@
 
 **Battle menu**
 
-- **Level up**: explore <a href="https://github.com/Akshay-Katiyar/UI-and-UX-1st">UI-and-UX-1st</a>, 19,849+ Bare Acts index and 30+ Flutter production apps
-- **Attune skills**: deploy <a href="https://github.com/Akshay-Katiyar">Open Acts</a>, <a href="https://github.com/Akshay-Katiyar">CaseNova</a> or <a href="https://github.com/Akshay-Katiyar/UI-and-UX-1st">UI-and-UX-1st</a>
-- **Travel**: <a href="https://github.com/Akshay-Katiyar">GitHub Profile</a>, <a href="https://www.linkedin.com/in/axkshay-katiyar">LinkedIn</a>, <a href="https://www.youtube.com/@LearningHubBox">YouTube</a> or <a href="mailto:192348432+Akshay-Katiyar@users.noreply.github.com">Direct Dispatch</a>
+- **Level up**: explore <a href="https://github.com/AxkshayKatiyar/UI-and-UX-1st">UI-and-UX-1st</a>, 19,849+ Bare Acts index and 30+ Flutter production apps
+- **Attune skills**: deploy <a href="https://github.com/AxkshayKatiyar">Open Acts</a>, <a href="https://github.com/AxkshayKatiyar">CaseNova</a> or <a href="https://github.com/AxkshayKatiyar/UI-and-UX-1st">UI-and-UX-1st</a>
+- **Travel**: <a href="https://github.com/AxkshayKatiyar">GitHub Profile</a>, <a href="https://www.linkedin.com/in/axkshay-katiyar">LinkedIn</a>, <a href="https://www.youtube.com/@LearningHubBox">YouTube</a> or <a href="mailto:192348432+AxkshayKatiyar@users.noreply.github.com">Direct Dispatch</a>
 - **Torch**: star a repo you use, it keeps the flame burning
 
-<a href="https://github.com/Akshay-Katiyar"><img src="./assets/btn-pro.svg" width="183" height="52" alt="Explore GHOST on GitHub" /></a>
+<a href="https://github.com/AxkshayKatiyar"><img src="./assets/btn-pro.svg" width="183" height="52" alt="Explore GHOST on GitHub" /></a>
 </details>
 
 <!-- DYNAMIC REAL-TIME TYPING TERMINAL -->
-<a href="https://github.com/Akshay-Katiyar">
+<a href="https://github.com/AxkshayKatiyar">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=61AFEF&center=true&vCenter=true&multiline=false&width=750&height=45&lines=Architecting+Autonomous+AI+Agent+Swarms;19%2C849%2B+Bare+Acts+Indexed+(Open+Acts);Sub-millisecond+Judicial+Precedent+Intelligence;30%2B+Production-Grade+Native+Flutter+Apps" alt="Realtime Typing Terminal Header" />
 </a>
 
 <!-- VERIFIED IDENTITY & CHANNEL BADGES -->
 <p align="center">
-  <a href="https://github.com/Akshay-Katiyar"><img src="https://img.shields.io/badge/GitHub-Akshay--Katiyar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
+  <a href="https://github.com/AxkshayKatiyar"><img src="https://img.shields.io/badge/GitHub-AxkshayKatiyar-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
   <a href="https://www.linkedin.com/in/axkshay-katiyar"><img src="https://img.shields.io/badge/LinkedIn-Axkshay--Katiyar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" /></a>
   <a href="https://www.youtube.com/@LearningHubBox"><img src="https://img.shields.io/badge/YouTube-@LearningHubBox-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel" /></a>
-  <a href="mailto:192348432+Akshay-Katiyar@users.noreply.github.com"><img src="https://img.shields.io/badge/Dispatch-Email%20Verified-008080?style=for-the-badge&logo=gmail&logoColor=white" alt="Direct Email Dispatch" /></a>
-  <a href="https://github.com/Akshay-Katiyar?tab=followers"><img src="https://img.shields.io/github/followers/Akshay-Katiyar?style=social&label=Follow" alt="GitHub Followers" /></a>
+  <a href="mailto:192348432+AxkshayKatiyar@users.noreply.github.com"><img src="https://img.shields.io/badge/Dispatch-Email%20Verified-008080?style=for-the-badge&logo=gmail&logoColor=white" alt="Direct Email Dispatch" /></a>
+  <a href="https://github.com/AxkshayKatiyar?tab=followers"><img src="https://img.shields.io/github/followers/AxkshayKatiyar?style=social&label=Follow" alt="GitHub Followers" /></a>
 </p>
 
 </div>
@@ -46,11 +46,11 @@
 <details>
 <summary><a name="divider-party"><img src="./assets/divider-party.svg" width="1200" height="120" alt="GHOST Swarm Quest: The autonomous party parses raw statutes, resolves precedent deadlock, eliminates UI jank, and conquers legacy monoliths with 30+ native applications. Click to enter the training grounds." /></a></summary>
 <br />
-<a href="https://github.com/Akshay-Katiyar"><img src="./assets/party-recruit.svg" width="1200" height="320" alt="GHOST Training Grounds: Autonomous AI Agent Swarms training on Open Acts statutory engine, CaseNova judicial intelligence, and 30+ native Flutter applications." /></a>
+<a href="https://github.com/AxkshayKatiyar"><img src="./assets/party-recruit.svg" width="1200" height="320" alt="GHOST Training Grounds: Autonomous AI Agent Swarms training on Open Acts statutory engine, CaseNova judicial intelligence, and 30+ native Flutter applications." /></a>
 
 **Enter the Forge.** Architecting autonomous AI agent swarms, statutory legal engines (19,849+ Bare Acts in Open Acts), precedent intelligence (CaseNova), and 30+ high-performance native Flutter apps. Free and MIT licensed.
 
-<a href="https://github.com/Akshay-Katiyar"><img src="./assets/btn-hub.svg" width="248" height="52" alt="Join AI Agent Hub on GitHub" /></a>
+<a href="https://github.com/AxkshayKatiyar"><img src="./assets/btn-hub.svg" width="248" height="52" alt="Join AI Agent Hub on GitHub" /></a>
 </details>
 
 ## <a name="h-about"><img src="./assets/h-about.svg" width="31" height="30" alt="" /></a> About Me
@@ -70,24 +70,24 @@ I actively build with **Claude Code**, **Gemini 3.8 Flash / 2.0**, **Antigravity
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Akshay-Katiyar&theme=radical&show_icons=true&count_private=true&include_all_commits=true&hide_border=false" alt="Akshay Katiyar GitHub Stats" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api?username=AxkshayKatiyar&theme=radical&show_icons=true&count_private=true&include_all_commits=true&hide_border=false" alt="Akshay Katiyar GitHub Stats" width="100%" />
     </td>
     <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshay-Katiyar&theme=radical&layout=compact&hide_border=false&langs_count=8" alt="Top Languages" width="100%" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AxkshayKatiyar&theme=radical&layout=compact&hide_border=false&langs_count=8" alt="Top Languages" width="100%" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img src="https://streak-stats.demolab.com/?user=Akshay-Katiyar&theme=radical&hide_border=false" alt="GitHub Readme Streak Stats" width="100%" />
+      <img src="https://streak-stats.demolab.com/?user=AxkshayKatiyar&theme=radical&hide_border=false" alt="GitHub Readme Streak Stats" width="100%" />
     </td>
   </tr>
 </table>
 
 <!-- CONTRIBUTION SNAKE ANIMATION -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Akshay-Katiyar/Akshay-Katiyar/output/github-contribution-grid-snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/AxkshayKatiyar/axkshaykatiyar/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
 </div>
@@ -101,22 +101,22 @@ Pick your discipline. Each class commands a specialized autonomous engine.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshay-Katiyar"><img src="./assets/card-open-acts.svg" width="600" height="210" alt="Open Acts, the Architect class: you index statutory legal corpus. 19,849+ Bare Acts." /></a>
-      <p><b><a href="https://github.com/Akshay-Katiyar">Open Acts</a></b>: Autonomous Indian statutory law corpus &amp; Bare Acts indexing engine: 19,849+ Acts, BNS/BNSS/BSA, and sub-millisecond Cloudflare edge search.</p>
+      <a href="https://github.com/AxkshayKatiyar"><img src="./assets/card-open-acts.svg" width="600" height="210" alt="Open Acts, the Architect class: you index statutory legal corpus. 19,849+ Bare Acts." /></a>
+      <p><b><a href="https://github.com/AxkshayKatiyar">Open Acts</a></b>: Autonomous Indian statutory law corpus &amp; Bare Acts indexing engine: 19,849+ Acts, BNS/BNSS/BSA, and sub-millisecond Cloudflare edge search.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshay-Katiyar"><img src="./assets/card-casenova.svg" width="600" height="210" alt="CaseNova, the Inquisitor class: you analyze judicial precedent." /></a>
-      <p><b><a href="https://github.com/Akshay-Katiyar">CaseNova</a></b>: Advanced AI Case Intelligence and Judicial Precedent Analysis Platform: citation networks, statutory synthesis, and multi-model verification.</p>
+      <a href="https://github.com/AxkshayKatiyar"><img src="./assets/card-casenova.svg" width="600" height="210" alt="CaseNova, the Inquisitor class: you analyze judicial precedent." /></a>
+      <p><b><a href="https://github.com/AxkshayKatiyar">CaseNova</a></b>: Advanced AI Case Intelligence and Judicial Precedent Analysis Platform: citation networks, statutory synthesis, and multi-model verification.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshay-Katiyar"><img src="./assets/card-flutter-forge.svg" width="600" height="210" alt="The Flutter Forge, the Forgemaster class: you forge native mobile apps. 30+ production applications." /></a>
-      <p><b><a href="https://github.com/Akshay-Katiyar">The Flutter Forge</a></b>: High-performance cross-platform software forge: 30+ production iOS, Android, and desktop apps with reactive state and offline-first persistence.</p>
+      <a href="https://github.com/AxkshayKatiyar"><img src="./assets/card-flutter-forge.svg" width="600" height="210" alt="The Flutter Forge, the Forgemaster class: you forge native mobile apps. 30+ production applications." /></a>
+      <p><b><a href="https://github.com/AxkshayKatiyar">The Flutter Forge</a></b>: High-performance cross-platform software forge: 30+ production iOS, Android, and desktop apps with reactive state and offline-first persistence.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Akshay-Katiyar/UI-and-UX-1st"><img src="./assets/card-ui-ux.svg" width="600" height="210" alt="UI-and-UX-1st, the Alchemist class: you build 3D WebGL interfaces." /></a>
-      <p><b><a href="https://github.com/Akshay-Katiyar/UI-and-UX-1st">UI-and-UX-1st</a></b>: High-performance interactive 3D WebGL, scrollytelling, Three.js shaders, and anti-slop design system engineering.</p>
+      <a href="https://github.com/AxkshayKatiyar/UI-and-UX-1st"><img src="./assets/card-ui-ux.svg" width="600" height="210" alt="UI-and-UX-1st, the Alchemist class: you build 3D WebGL interfaces." /></a>
+      <p><b><a href="https://github.com/AxkshayKatiyar/UI-and-UX-1st">UI-and-UX-1st</a></b>: High-performance interactive 3D WebGL, scrollytelling, Three.js shaders, and anti-slop design system engineering.</p>
     </td>
   </tr>
 </table>
@@ -126,15 +126,15 @@ Pick your discipline. Each class commands a specialized autonomous engine.
 <br />
 <img src="./assets/loot-open.svg" width="1200" height="350" alt="Items found: 9 production applications &amp; systems" />
 
-- **[Open Acts Core](https://github.com/Akshay-Katiyar)**: Full corpus of 19,849+ Central and State Bare Acts, indexed with sub-millisecond edge vector search.
-- **[CaseNova Precedent Engine](https://github.com/Akshay-Katiyar)**: Autonomous judicial precedent analyzer and case law intelligence engine.
-- **[UI-and-UX-1st Experience](https://github.com/Akshay-Katiyar/UI-and-UX-1st)**: 60 FPS WebGL 3D scrollytelling, Three.js shaders, and anti-slop design system.
-- **[FinTrack Native](https://github.com/Akshay-Katiyar)**: Production Flutter personal finance tracker with offline-first SQLite and AES encryption.
-- **[MealVault](https://github.com/Akshay-Katiyar)**: Production dietary planning and nutrition tracker with custom barcode scanner and local storage.
-- **[WeatherSphere](https://github.com/Akshay-Katiyar)**: Real-time radar weather client with interactive canvas animations and multi-city telemetry.
-- **[HabitFlow](https://github.com/Akshay-Katiyar)**: Habit tracking engine with streak preservation, heatmap analytics, and local notifications.
-- **[JusticeTracker](https://github.com/Akshay-Katiyar)**: Legal case hearing scheduler and cause-list tracker for Indian courts.
-- **[MediaForge Suite](https://github.com/Akshay-Katiyar)**: High-speed audio/video transcoder and batch converter built with Flutter and FFmpeg.
+- **[Open Acts Core](https://github.com/AxkshayKatiyar)**: Full corpus of 19,849+ Central and State Bare Acts, indexed with sub-millisecond edge vector search.
+- **[CaseNova Precedent Engine](https://github.com/AxkshayKatiyar)**: Autonomous judicial precedent analyzer and case law intelligence engine.
+- **[UI-and-UX-1st Experience](https://github.com/AxkshayKatiyar/UI-and-UX-1st)**: 60 FPS WebGL 3D scrollytelling, Three.js shaders, and anti-slop design system.
+- **[FinTrack Native](https://github.com/AxkshayKatiyar)**: Production Flutter personal finance tracker with offline-first SQLite and AES encryption.
+- **[MealVault](https://github.com/AxkshayKatiyar)**: Production dietary planning and nutrition tracker with custom barcode scanner and local storage.
+- **[WeatherSphere](https://github.com/AxkshayKatiyar)**: Real-time radar weather client with interactive canvas animations and multi-city telemetry.
+- **[HabitFlow](https://github.com/AxkshayKatiyar)**: Habit tracking engine with streak preservation, heatmap analytics, and local notifications.
+- **[JusticeTracker](https://github.com/AxkshayKatiyar)**: Legal case hearing scheduler and cause-list tracker for Indian courts.
+- **[MediaForge Suite](https://github.com/AxkshayKatiyar)**: High-speed audio/video transcoder and batch converter built with Flutter and FFmpeg.
 
 </details>
 
@@ -143,13 +143,13 @@ Pick your discipline. Each class commands a specialized autonomous engine.
 <details>
 <summary><picture><img src="./assets/fog-gate.svg" width="95%" alt="Enter the fog gate: The $50K Proprietary Monolith awaits" /></picture></summary>
 <br />
-<a href="https://github.com/Akshay-Katiyar"><img src="./assets/boss.svg" width="1200" height="470" alt="Boss fight: Open Acts, CaseNova, and Flutter Forge dismantle The $50K Proprietary Monolith with 19,849+ Bare Acts and 30+ native applications." /></a>
+<a href="https://github.com/AxkshayKatiyar"><img src="./assets/boss.svg" width="1200" height="470" alt="Boss fight: Open Acts, CaseNova, and Flutter Forge dismantle The $50K Proprietary Monolith with 19,849+ Bare Acts and 30+ native applications." /></a>
 
 **The $50K Proprietary Monolith.** Weakness: autonomous agent swarms and open-source legaltech you run yourself. Open Acts, CaseNova, and high-performance native Flutter software shatter paywalled databases, eliminate enterprise vendor lock-in, and deliver sub-millisecond execution traditional consultancies charge tens of thousands for. 100% Free & MIT licensed.
 
 **Deploy the Swarm.** High-agency autonomous agent swarms, 7-gate quality delivery contracts, and sub-millisecond Cloudflare edge architectures built together.
 
-<a href="https://github.com/Akshay-Katiyar"><img src="./assets/btn-pro.svg" width="183" height="52" alt="Join Akshay Katiyar on GitHub" /></a>
+<a href="https://github.com/AxkshayKatiyar"><img src="./assets/btn-pro.svg" width="183" height="52" alt="Join Akshay Katiyar on GitHub" /></a>
 </details>
 
 ## <a name="h-stack"><img src="./assets/h-stack.svg" width="30" height="30" alt="" /></a> Tech Stack
@@ -353,7 +353,7 @@ Explore the deep technical specifications, API schemas, and maintenance runbooks
 <details>
 <summary><b>Who is GHOST (Akshay Katiyar)?</b></summary>
 <br />
-<b>GHOST (Akshay Katiyar)</b> is an Autonomous Systems Architect, Legaltech Pioneer, and AI Agent Engineer. He builds autonomous AI agent swarms, statutory legal engines (<a href="https://github.com/Akshay-Katiyar">Open Acts</a>, <a href="https://github.com/Akshay-Katiyar">CaseNova</a>), high-performance 3D WebGL experiences (<a href="https://github.com/Akshay-Katiyar/UI-and-UX-1st">UI-and-UX-1st</a>), and 30+ native Flutter applications. Connect on <a href="https://github.com/Akshay-Katiyar">GitHub</a>, <a href="https://www.linkedin.com/in/axkshay-katiyar">LinkedIn</a>, or watch on <a href="https://www.youtube.com/@LearningHubBox">YouTube</a>.
+<b>GHOST (Akshay Katiyar)</b> is an Autonomous Systems Architect, Legaltech Pioneer, and AI Agent Engineer. He builds autonomous AI agent swarms, statutory legal engines (<a href="https://github.com/AxkshayKatiyar">Open Acts</a>, <a href="https://github.com/AxkshayKatiyar">CaseNova</a>), high-performance 3D WebGL experiences (<a href="https://github.com/AxkshayKatiyar/UI-and-UX-1st">UI-and-UX-1st</a>), and 30+ native Flutter applications. Connect on <a href="https://github.com/AxkshayKatiyar">GitHub</a>, <a href="https://www.linkedin.com/in/axkshay-katiyar">LinkedIn</a>, or watch on <a href="https://www.youtube.com/@LearningHubBox">YouTube</a>.
 </details>
 
 <details>
@@ -392,7 +392,7 @@ Through a multi-model verification loop and statutory grounding: Open Acts index
 <details>
 <summary><b>Where can I learn and connect with GHOST?</b></summary>
 <br />
-Explore open-source repositories and agent architectures on <a href="https://github.com/Akshay-Katiyar">GitHub</a>, follow professional updates on <a href="https://www.linkedin.com/in/axkshay-katiyar">LinkedIn</a>, and subscribe to tutorials and system walk-throughs on YouTube at <a href="https://www.youtube.com/@LearningHubBox">@LearningHubBox</a>.
+Explore open-source repositories and agent architectures on <a href="https://github.com/AxkshayKatiyar">GitHub</a>, follow professional updates on <a href="https://www.linkedin.com/in/axkshay-katiyar">LinkedIn</a>, and subscribe to tutorials and system walk-throughs on YouTube at <a href="https://www.youtube.com/@LearningHubBox">@LearningHubBox</a>.
 </details>
 
 ---
@@ -400,9 +400,9 @@ Explore open-source repositories and agent architectures on <a href="https://git
 ## <a name="h-connect"><img src="./assets/h-connect.svg" width="30" height="30" alt="" /></a> Connect
 
 <p align="center">
-  <a href="https://github.com/Akshay-Katiyar"><img src="./assets/btn-website.svg" width="155" height="52" alt="Akshay Katiyar on GitHub" /></a>
+  <a href="https://github.com/AxkshayKatiyar"><img src="./assets/btn-website.svg" width="155" height="52" alt="Akshay Katiyar on GitHub" /></a>
   <a href="https://www.linkedin.com/in/axkshay-katiyar"><img src="./assets/btn-linkedin.svg" width="165" height="52" alt="Akshay Katiyar on LinkedIn" /></a>
   <a href="https://www.youtube.com/@LearningHubBox"><img src="./assets/btn-youtube.svg" width="165" height="52" alt="LearningHubBox on YouTube" /></a>
-  <a href="https://github.com/Akshay-Katiyar"><img src="./assets/btn-hub.svg" width="220" height="52" alt="Akshay Katiyar AI Agent Hub" /></a>
-  <a href="mailto:192348432+Akshay-Katiyar@users.noreply.github.com"><img src="./assets/btn-pro.svg" width="195" height="52" alt="Connect with Akshay Katiyar" /></a>
+  <a href="https://github.com/AxkshayKatiyar"><img src="./assets/btn-hub.svg" width="220" height="52" alt="Akshay Katiyar AI Agent Hub" /></a>
+  <a href="mailto:192348432+AxkshayKatiyar@users.noreply.github.com"><img src="./assets/btn-pro.svg" width="195" height="52" alt="Connect with Akshay Katiyar" /></a>
 </p>
